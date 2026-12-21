@@ -1,76 +1,43 @@
-# Crosshair Libre 🎯
+# Free Crosshair — Free Customizable Python Crosshair Overlay for FPS Games
 
-Una mira (crosshair) gratuita y de código abierto para tus juegos.
-Sin suscripciones, sin cuentas, sin anuncios. Solo una mira bonita
-en el centro de tu pantalla, como debe ser.
+A free, customizable crosshair overlay built with Python and Tkinter for FPS games such as Valorant and CS2. Adjust the crosshair color, size, thickness, gap, dot and opacity to match your play style.
 
-> ¿Por qué pagar por un punto en la pantalla? Exacto. Por eso existe esto.
+## Features
 
-## Qué hace
+- **Free crosshair overlay** — no account and no paywall
+- **Customizable** — color, size, thickness, gap, center dot and opacity
+- **Presets** — ready-made styles inspired by popular FPS games
+- **Lightweight Python app** — uses `tkinter`, which ships with Python
+- **Hotkeys** — `F8` toggles the crosshair, `F9` toggles the control panel
 
-- 🖥️ **Overlay transparente siempre encima**, centrado en tu pantalla.
-- 🖱️ **Click-through en Windows**: los clics atraviesan la mira.
-- 🎨 **Personalizable**: color, forma, largo, grosor, hueco central,
-  tamaño del punto, radio del círculo y contorno oscuro.
-- ✨ **6 presets** listos: Clásico verde, Neón cian, Sniper rojo,
-  Minimal blanco, Rosa streamer y T táctica.
-- ⌨️ **Hotkeys**: `F8` mostrar/ocultar, `F9` siguiente preset.
-- 💾 Guarda tu configuración automáticamente.
+## How to use
 
-Formas disponibles: cruz, solo punto, círculo + punto, cruz + punto,
-aspa (X) y T (sin brazo superior, para ver la cabeza del objetivo).
-
-## Qué NO hace
-
-Esto es **solo una mira visual**, como pegar un punto en el monitor:
-
-- ❌ No lee la memoria del juego ni usa APIs de jugadores.
-- ❌ No es un aimbot ni asiste la puntería.
-- ❌ No automatiza disparos ni movimientos.
-- ❌ No inyecta código en ningún proceso.
-
-⚠️ Aun así, **revisa las normas de tu juego**: algunos títulos
-competitivos prohíben cualquier overlay externo. Úsalo donde esté
-permitido (juegos sin mira propia, modos casuales, práctica, etc.).
-
-## Cómo usarlo
-
-Requisitos: Python 3.10 o superior. Sin dependencias obligatorias
-(usa `tkinter`, que viene con Python).
+Requirements: Python 3.10 or newer. No required dependencies (it uses `tkinter`, which comes with Python).
 
 ```bash
-git clone https://github.com/TU-USUARIO/crosshair-libre.git
-cd crosshair-libre
+git clone https://github.com/yxvsef/free-crosshair.git
+cd free-crosshair
 python main.py
 ```
 
-También puedes lanzarlo como módulo:
+### Global hotkeys (optional)
 
-```bash
-python -m crosshair_libre
-```
-
-### Hotkey global (opcional)
-
-Por defecto, `F8`/`F9` funcionan con el panel de control enfocado.
-Para que funcionen **dentro del juego**, instala `pynput`:
+By default, `F8` / `F9` work while the control panel is focused. To make them work **inside your game**, install `pynput`:
 
 ```bash
 pip install pynput
 ```
 
-Y vuelve a abrir la app. Nada más que configurar.
+Then restart the app. Nothing else to configure.
 
-## Estructura del proyecto
+## Project structure
 
 ```
-crosshair-libre/
-├── main.py                  # entrada rápida
-├── crosshair_libre/
-│   ├── app.py               # overlay + panel de control (tkinter)
-│   └── config.py            # configuración, presets y geometría
-└── tests/
-    └── test_config.py       # tests sin interfaz gráfica
+free-crosshair/
+├── main.py          # entry point
+├── pyproject.toml   # project metadata
+├── README.md
+└── LICENSE          # MIT license
 ```
 
 ## Tests
@@ -80,16 +47,16 @@ pip install pytest
 pytest
 ```
 
-## Ideas para contribuir
+## Contributing ideas
 
-- [ ] Guardar presets propios con nombre
-- [ ] Importar/exportar códigos de mira
-- [ ] Segundo monitor / posición personalizada
-- [ ] Empaquetar como `.exe` para quien no tenga Python
-- [ ] Traducciones (EN / FR / العربية)
+- [ ] Save your own named presets
+- [ ] Import/export crosshair codes
+- [ ] Second monitor / custom position support
+- [ ] Package as an `.exe` for users without Python
+- [ ] Translations
 
-Las contribuciones son bienvenidas: abre un *issue* o un *pull request*.
+Contributions are welcome: open an *issue* or a *pull request*.
 
-## Licencia
+## License
 
-[MIT](LICENSE) — úsalo, cópialo, mejóralo y compártelo gratis.
+[MIT](LICENSE) — use it, copy it, improve it and share it for free.
