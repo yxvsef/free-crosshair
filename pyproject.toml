@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crosshair-libre"
+version = "0.1.0"
+description = "Mira (crosshair) gratuita y de código abierto para juegos: overlay transparente personalizable"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["crosshair", "overlay", "gaming", "python", "tkinter"]
+dependencies = []
+
+[project.optional-dependencies]
+hotkeys = ["pynput>=1.7"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+crosshair-libre = "crosshair_libre.app:main"
+
+[tool.setuptools]
+packages = ["crosshair_libre"]
