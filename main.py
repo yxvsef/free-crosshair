@@ -1,4 +1,4 @@
-"""Punto de entrada rápido: python main.py"""
+"""Quick entry point: python main.py"""
 
 from crosshair_libre.app import main
 
