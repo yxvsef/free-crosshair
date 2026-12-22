@@ -3,13 +3,13 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "crosshair-libre"
-version = "0.1.0"
-description = "Mira (crosshair) gratuita y de código abierto para juegos: overlay transparente personalizable"
+name = "free-crosshair"
+version = "2.1.0"
+description = "Free pro crosshair gallery, designer and overlay for CS2 and Valorant: 72 pro-inspired crosshairs, favorites, custom designs, Valorant/CS2 code import-export"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-keywords = ["crosshair", "overlay", "gaming", "python", "tkinter"]
+keywords = ["crosshair", "cs2", "valorant", "crosshair-overlay", "pro-crosshair", "fps", "gaming", "python", "tkinter", "free-crosshair"]
 dependencies = []
 
 [project.optional-dependencies]
@@ -17,7 +17,7 @@ hotkeys = ["pynput>=1.7"]
 dev = ["pytest>=7"]
 
 [project.scripts]
-crosshair-libre = "crosshair_libre.app:main"
+free-crosshair = "crosshair_libre.app:main"
 
 [tool.setuptools]
 packages = ["crosshair_libre"]
