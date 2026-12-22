@@ -1,3 +1,3 @@
-"""Crosshair Libre: mira visual gratuita y de código abierto."""
+"""Free Crosshair: pro crosshair gallery, designer and overlay."""
 
-__version__ = "0.1.0"
+__version__ = "2.0.0"
